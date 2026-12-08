@@ -28,6 +28,7 @@ One of the prizes was a voucher to buy a domain, so I purchased [junian.net](htt
 Following section is list of articles or posts I've wrote ordered by published date.
 
 <!-- feed start -->
+- `Dec 06, 2026` [Turning Comic Book Covers into Cinematic Character Trailers With AI](https://www.junian.dev/blog/ai-comic-cover-to-cinematic-trailer/)
 - `Nov 16, 2026` [cURL Download File: Commands for Mac, Linux and Windows](https://www.junian.dev/blog/curl-download-file/)
 - `Nov 05, 2026` [WinForms .NET Apps - Demos and Examples](https://www.junian.dev/dotnet-winforms-apps/)
 - `Nov 04, 2026` [HashPeek - Open Source Cross-platform File Checksum Tool](https://www.junian.dev/hashpeek/)
